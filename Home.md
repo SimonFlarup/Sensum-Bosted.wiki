@@ -5,7 +5,8 @@ Skal du lave en ny log? Så kopier _Template_
 
 ## Samarbejds- og vejlederaftale:
 Det gældende samarbejds- og vejlederaftale dokument kan findes som google docs dokument her:
-https://docs.google.com/document/d/1RpPq0wOmzST_rtEFXA7UfL7chbXg6vPmTmBYSOYk3n8
+Samarbejdsaftale: https://docs.google.com/document/d/1RpPq0wOmzST_rtEFXA7UfL7chbXg6vPmTmBYSOYk3n8
+Vejlederaftale: https://docs.google.com/document/d/1-tHPwV_XqslFMQCq6vkAWQEHk28XNIIk2yywJTqScoQ/edit
 
 ## Øvrigt materiale
 Gruppen har oprettet en mappe i google drev som samler alle filer i et centralt sted. Du finder denne mappe her:
@@ -16,4 +17,3 @@ Vær dog opmærksom på at al kode forefindes her på github.
 ## Kommunikationsveje
 ~~Gruppen har, som beskrevet i samarbejdsaftalen, oprettet en discord server, der har til formål at samle diskussioner og kommunikationer. Der er her også mulighed for at kommunikere verbalt via såkaldte _voice-channels_.
 Denne server kan tilgås via dette link: *MANGLER*~~
-
