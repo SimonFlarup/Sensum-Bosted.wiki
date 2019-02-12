@@ -5,7 +5,7 @@ Skal du lave en ny log? Så kopier _Template_
 
 ## Samarbejds- og vejlederaftale:
 Det gældende samarbejds- og vejlederaftale dokument kan findes som google docs dokument her:
-*MANGLER*
+https://docs.google.com/document/d/1RpPq0wOmzST_rtEFXA7UfL7chbXg6vPmTmBYSOYk3n8
 
 ## Øvrigt materiale
 Gruppen har oprettet en mappe i google drev som samler alle filer i et centralt sted. Du finder denne mappe her:
