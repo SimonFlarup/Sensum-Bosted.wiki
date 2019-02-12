@@ -1,1 +1,19 @@
-Welcome to the Sensum-Bosted wiki!
+# Velkommen til Gruppe 33's semesterprojekt wiki!
+Du vil her finde logbog over projektet under hver uge. Du kan også finde informationer omkring brugen af version styrings systemet **Git**, samt **GitHub.com**
+
+Skal du lave en ny log? Så kopier _Template_
+
+## Samarbejds- og vejlederaftale:
+Det gældende samarbejds- og vejlederaftale dokument kan findes som google docs dokument her:
+*MANGLER*
+
+## Øvrigt materiale
+Gruppen har oprettet en mappe i google drev som samler alle filer i et centralt sted. Du finder denne mappe her:
+*MANGLER*
+
+Vær dog opmærksom på at al kode forefindes her på github.
+
+## Kommunikationsveje
+~~Gruppen har, som beskrevet i samarbejdsaftalen, oprettet en discord server, der har til formål at samle diskussioner og kommunikationer. Der er her også mulighed for at kommunikere verbalt via såkaldte _voice-channels_.
+Denne server kan tilgås via dette link: *MANGLER*~~
+
