@@ -9,7 +9,7 @@ Det gældende samarbejds- og vejlederaftale dokument kan findes som google docs 
 
 ## Øvrigt materiale
 Gruppen har oprettet en mappe i google drev som samler alle filer i et centralt sted. Du finder denne mappe her:
-*MANGLER*
+https://drive.google.com/drive/folders/1wv6_feda4uS-gdazutqmVjcxwh0RUdvr?usp=sharing
 
 Vær dog opmærksom på at al kode forefindes her på github.
 
