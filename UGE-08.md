@@ -21,4 +21,7 @@ Færdiggør projektforslag:
 Første punkt på dagsordenen var at holde mødet med Erik. Der snakkede vi om starten på projektet, nærmere inceptionsfasen og specielt Use Case.
 Vi fik også et A3 ark med modeller over de forskellige processer i faserne gennem projektet.
 
+Vi fik færdiggjort vores projektforslag.
+
 **Arbejde til næste gang:**
+Man må gerne være forberedt mht. Aktørmodel og Use Cases, men intet krav.
