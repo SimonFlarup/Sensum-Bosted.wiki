@@ -25,6 +25,6 @@
 * Vores motivation manglede noget motivation omkring problemet. Der var kun motivation omkring indlæringen.
 * Under gruppeværktøjer glemte vi at nævne logbog.
 * Samarbejdsaftalen skal indeholde vores Belbin roller.
-* Vi blev introduceret til CRUD (Creat, Read, Update and Delete) til brug i use-cases (admin privilegier).
+* Vi blev introduceret til CRUD (Create, Read, Update and Delete) til brug i use-cases (admin privilegier).
 
 **Arbejde til næste gang:**
