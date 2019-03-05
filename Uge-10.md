@@ -2,7 +2,7 @@
 **Lokation:** Ø32-602a-2
 
 **Tilstede:**
-* Jacob
+* Jakob
 * Jonas
 * Kim
 * Niclas
