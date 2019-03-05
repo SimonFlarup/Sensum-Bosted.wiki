@@ -10,7 +10,7 @@
 * Simon
 
 **Ikke tilstede**
-* Jacob (syg)
+* Jakob (syg)
 
 **Forberedelse:**
 * Tænke over spørgsmål til virksomhedsmøde med EG Team Online.
