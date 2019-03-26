@@ -1,4 +1,5 @@
-13 Ugedag
+Ugedag: Tirsdag
+
 **Lokation:**
 
 U17 9:15 - 11
