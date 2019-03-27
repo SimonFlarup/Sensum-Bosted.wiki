@@ -18,6 +18,21 @@ https://drive.google.com/drive/folders/1wv6_feda4uS-gdazutqmVjcxwh0RUdvr?usp=sha
 
 Vær dog opmærksom på at al kode forefindes her på github.
 
+## Udviklingsorganisering
+Gruppen er delt op i 3 teams:
+
+**Team A:**
+
+Kim og Sebastian
+
+**Team B:**
+
+Jakob og Niclas
+
+**Team C:**
+
+Jonas og Simon
+
 ## Kommunikationsveje
 ~~Gruppen har, som beskrevet i samarbejdsaftalen, oprettet en discord server, der har til formål at samle diskussioner og kommunikationer. Der er her også mulighed for at kommunikere verbalt via såkaldte _voice-channels_.
 Denne server kan tilgås via dette link: *MANGLER*~~
